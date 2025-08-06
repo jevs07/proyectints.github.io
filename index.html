@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Producción</title>
+</head>
+<body background="degrado.jpg" bgcolor="#FFE4B5">
+    
+    <center>
+        <br>
+        <img src="form.gif" alt="Animación" width="1000" height="300">
+        <br><br>
+        
+        <h2><font color="#FF1493" face="Arial" size="6"><u>FORMULARIO</u></font></h2>
+        <br>
+        
+        <form action="#" method="post">
+            <table bgcolor="#F0F8FF" cellpadding="15" cellspacing="2" border="5" bordercolor="#FF6347">
+                
+                <tr bgcolor="#32CD32">
+                    <td colspan="2" align="center">
+                        <h3><font color="#FFFFFF" face="Arial" size="5">DATOS</font></h3>
+                    </td>
+                </tr>
+                
+                <tr bgcolor="#FFB6C1">
+                    <td width="200"><b><font color="#8B0000" size="4">Fecha de Producción:</font></b></td>
+                    <td><input type="date" id="fecha" name="fecha" required style="background-color: #FFFACD;"></td>
+                </tr>
+                
+                <tr bgcolor="#98FB98">
+                    <td><b><font color="#4B0082" size="4">Cantidad de Ladrillos:</font></b></td>
+                    <td><input type="number" id="cantidad" name="cantidad" min="1" required style="background-color: #F0FFFF;"></td>
+                </tr>
+                
+                <tr bgcolor="#DDA0DD">
+                    <td><b><font color="#006400" size="4">Tipo de Plástico:</font></b></td>
+                    <td>
+                        <select id="plastico" name="plastico" required style="background-color: #FFF8DC;">
+                            <option value="">-- Seleccione --</option>
+                            <option value="PET" style="background-color: #E0FFFF;">PET - Botellas de agua y refrescos</option>
+                            <option value="HDPE" style="background-color: #F0FFF0;">HDPE - Envases de detergente y shampoo</option>
+                            <option value="LDPE" style="background-color: #FFF0F5;">LDPE - Bolsas plásticas y films</option>
+                            <option value="PP" style="background-color: #FFFAF0;">PP - Tapas de botellas y envases</option>
+                            <option value="PS" style="background-color: #F5FFFA;">PS - Vasos desechables y espuma</option>
+                            <option value="Otro" style="background-color: #FDF5E6;">Otro tipo de plástico</option>
+                        </select>
+                    </td>
+                </tr>
+                
+                <tr bgcolor="#87CEEB">
+                    <td><b><font color="#B22222" size="4">Peso Total (kg):</font></b></td>
+                    <td><input type="number" id="peso" name="peso" min="0" step="0.1" required style="background-color: #FFEFD5;"></td>
+                </tr>
+                
+                <tr bgcolor="#F0E68C">
+                    <td><b><font color="#FF4500" size="4">Responsable:</font></b></td>
+                    <td><input type="text" id="responsable" name="responsable" required style="background-color: #E6E6FA;"></td>
+                </tr>
+                
+                <tr bgcolor="#FFA07A">
+                    <td><b><font color="#2F4F4F" size="4">Color del Ladrillo:</font></b></td>
+                    <td><input type="color" id="color" name="color" value="#b8860b" required style="background-color: #F5F5DC;"></td>
+                </tr>
+                
+                <tr bgcolor="#20B2AA">
+                    <td><b><font color="#FFFFFF" size="4">Costo Aproximado:</font></b></td>
+                    <td><input type="number" id="costo" name="costo" min="0" step="0.01" required style="background-color: #FFFAFA;"></td>
+                </tr>
+                
+                <tr bgcolor="#FF69B4">
+                    <td colspan="2" align="center">
+                        <br>
+                        <input type="submit" value="Enviar" style="background-color: #FFD700; color: #8B0000; font-size: 18px; font-weight: bold; padding: 10px 30px; border: 3px solid #FF4500; border-radius: 10px;">
+                        <br><br>
+                    </td>
+                </tr>
+                
+            </table>
+        </form>
+        
+        <br><br>
+        <marquee bgcolor="#FF6347" width="80%">
+            <font color="#FFFFFF" size="3"><b>*** FORMULARIO DE PRODUCCIÓN DE LADRILLOS ECOLÓGICOS ***</b></font>
+        </marquee>
+        
+    </center>
+    
+</body>
+</html>
